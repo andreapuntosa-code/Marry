@@ -1,0 +1,34 @@
+{
+  "title": "POV: sei un cittadino qualunque\nnella Francia di Luigi XIV",
+  "voice": {"voice": "im_nicola", "lang": "it", "speed": 1.02},
+  "display": {
+    "milleseicentosessantuno": "1661", "quattordicesimo": "XIV", "milleseicentottantadue": "1682",
+    "milleseicentottantotto": "1688", "milleseicentottantacinque": "1685", "milleseicentonovantatré": "1693",
+    "millesettecentonove": "1709", "millesettecentoquindici": "1715", "primo": "1", "settantadue": "72",
+    "venti": "20", "otto": "8", "dieci": "10"
+  },
+  "shots": [
+    {"id": "king", "scene": "king", "camera": "craneUp",
+     "text": "Francia, milleseicentosessantuno. Il giovane Luigi quattordicesimo decide di governare da solo. Lo chiameranno il Re Sole."},
+    {"id": "village", "scene": "village", "camera": "fpvDive",
+     "text": "Ma tu non vivi a corte. Sei uno dei circa venti milioni di francesi. E come otto su dieci, sei un contadino."},
+    {"id": "taxes", "scene": "taxes", "camera": "pushIn",
+     "text": "Paghi la taglia al re: nobili e clero ne sono esenti. Poi la decima alla Chiesa. E la gabella, perfino sul sale."},
+    {"id": "versailles", "scene": "versailles", "camera": "truck",
+     "text": "Nel milleseicentottantadue la corte si trasferisce a Versailles. Specchi, fontane, oro ovunque."},
+    {"id": "bread", "scene": "bread", "camera": "crashZoom",
+     "text": "Tu invece mangi pane nero e zuppa. Quando il pane c'è."},
+    {"id": "war", "scene": "war", "camera": "handheld",
+     "text": "E il re ama la guerra. Dal milleseicentottantotto ogni villaggio deve dare uomini alla milizia, estratti a sorte. Può toccare a te."},
+    {"id": "exile", "scene": "exile", "camera": "pullBack",
+     "text": "Nel milleseicentottantacinque il re revoca l'Editto di Nantes. I protestanti devono convertirsi o fuggire. Centinaia di migliaia lasciano la Francia."},
+    {"id": "famine", "scene": "famine", "camera": "dollyIn",
+     "text": "Milleseicentonovantatré. Pioggia, gelo, raccolti perduti. La grande carestia uccide più di un milione di persone."},
+    {"id": "winter", "scene": "winter", "camera": "handheldSlow",
+     "text": "Millesettecentonove. Il Grande Inverno. Fa così freddo che il vino gela nelle botti."},
+    {"id": "funeral", "scene": "funeral", "camera": "craneDown",
+     "text": "Primo settembre millesettecentoquindici. Dopo settantadue anni di regno, il Re Sole muore. Al passaggio del suo feretro, c'è chi festeggia."},
+    {"id": "outro", "scene": "outro", "camera": "crashZoomOut",
+     "text": "Tu sei ancora qui. Ma saresti sopravvissuto davvero?"}
+  ]
+}
