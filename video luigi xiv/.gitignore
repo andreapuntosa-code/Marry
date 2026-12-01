@@ -2,3 +2,5 @@ sorgente/preview/
 sorgente/_parts/
 sorgente/models/
 sorgente/__pycache__/
+sorgente/_assemble/
+higgsfield/clips/*.mp4

@@ -1,5 +1,18 @@
 # POV: sei un cittadino qualunque nella Francia di Luigi XIV
 
+## Versione Higgsfield (fotorealistica)
+
+1. Apri `higgsfield/PROMPTS.md`: per ognuna delle 11 riprese ci sono il prompt e il movimento di
+   camera da usare in Higgsfield.
+2. Salva le clip generate in `higgsfield/clips/` (`01_king.mp4` ... `11_outro.mp4`).
+3. Lancia `cd sorgente && python3 assemble.py ../luigi_xiv_higgsfield.mp4`.
+
+Il montaggio fa tutto da solo:
+- adatta ogni clip a 9:16 e alla durata della sua ripresa;
+- aggiunge voce, musica, effetti, sottotitoli parola per parola e l'anno in alto.
+
+## Versione illustrata (già pronta: `luigi_xiv_pov.mp4`)
+
 Short verticale 1080×1920 a 30 fps, circa 85 secondi. Il formato è quello dei POV storici in stile
 Higgsfield:
 - una ripresa diversa ogni 4-9 secondi, ciascuna con il suo movimento di camera;
