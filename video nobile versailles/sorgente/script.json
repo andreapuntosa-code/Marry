@@ -1,0 +1,113 @@
+{
+ "title": "POV: you're a nobleman\nat the Sun King's court",
+ "voice": {
+  "voice": "am_michael",
+  "lang": "en-us",
+  "speed": 1.0
+ },
+ "display": {
+  "sixteen-eighty-five": "1685",
+  "eight-thirty": "8:30",
+  "one-o'clock": "1 PM"
+ },
+ "shots": [
+  {
+   "id": "wake",
+   "camera": "pushIn",
+   "year": "1685",
+   "sfx": [
+    "boom",
+    "birds"
+   ],
+   "text": "Versailles, sixteen-eighty-five. You are a nobleman of the sword. For centuries, your family has fought for the king. But today, your battle is a different one."
+  },
+  {
+   "id": "dress",
+   "camera": "truck",
+   "whip": true,
+   "sfx": [
+    "rustle"
+   ],
+   "text": "At dawn, your valet dresses you. Silk stockings, high heels, an enormous wig. And at your side, the sword."
+  },
+  {
+   "id": "corridor",
+   "camera": "float",
+   "whip": true,
+   "sfx": [
+    "murmur",
+    "steps"
+   ],
+   "text": "Outside, the corridors are packed with courtiers. Thousands of people live in this palace. And the smell... let's not talk about it."
+  },
+  {
+   "id": "lever",
+   "camera": "craneDown",
+   "year": "8:30",
+   "sfx": [
+    "boom",
+    "murmur"
+   ],
+   "text": "Eight-thirty. The king wakes up. Dozens of nobles watch him get out of bed. Handing him his shirt is an honor for very few."
+  },
+  {
+   "id": "mirrors",
+   "camera": "float",
+   "whip": true,
+   "sfx": [
+    "murmur",
+    "shimmer"
+   ],
+   "text": "In the Hall of Mirrors, you have one job: be seen. The king notices who is missing."
+  },
+  {
+   "id": "dinner",
+   "camera": "pushIn",
+   "year": "1 PM",
+   "sfx": [
+    "cutlery"
+   ],
+   "text": "At one-o'clock, the king eats. You stand, and watch him."
+  },
+  {
+   "id": "gardens",
+   "camera": "truck",
+   "whip": true,
+   "sfx": [
+    "water",
+    "birds",
+    "horn"
+   ],
+   "text": "Then, walks among the fountains, and the royal hunt."
+  },
+  {
+   "id": "cards",
+   "camera": "crashZoom",
+   "sfx": [
+    "boom",
+    "coins",
+    "crackle"
+   ],
+   "text": "At night, cards. Whole fortunes are lost, and only the king's favor can save you from your debts."
+  },
+  {
+   "id": "sword",
+   "camera": "dollyIn",
+   "sfx": [
+    "boom",
+    "blade"
+   ],
+   "text": "And your sword? Duels are forbidden. Your grandfather carried it into battle. You carry it to bow."
+  },
+  {
+   "id": "night",
+   "camera": "crashZoomOut",
+   "sfx": [
+    "boom",
+    "crackle",
+    "clock"
+   ],
+   "text": "At midnight, you return to your tiny room. Tomorrow, the same again. Would you do it?"
+  }
+ ]
+}
