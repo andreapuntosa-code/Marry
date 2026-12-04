@@ -1,0 +1,25 @@
+{
+ "voice": {"voice": "am_michael", "lang": "en-us", "speed": 1.0},
+ "display": {},
+ "phrases": [
+  ["October eighteenth, sixteen eighty-five", "October 18, 1685"], ["sixteen eighty-one", "1681"], ["fifteen ninety-eight", "1598"],
+  ["Louis the Fourteenth", "Louis XIV"], ["Henri the Fourth", "Henri IV"], ["fifteen days", "15 days"],
+  ["two hundred thousand", "200,000"], ["seventeen hundred", "1700"], ["fifteen hundred", "1,500"], ["seventeen-oh-two", "1702"],
+  ["seventeen eighty-seven", "1787"], ["a hundred and two", "102"], ["one in five", "1 in 5"], ["Eleven days", "11 days"]
+ ],
+ "shots": [
+  {"id": "hook", "text": "October eighteenth, sixteen eighty-five. At the palace of Fontainebleau, Louis the Fourteenth signs a single document. And for close to a million of his subjects, praying the way they pray becomes a crime."},
+  {"id": "nantes", "text": "They are the Huguenots, French Protestants. Since fifteen ninety-eight, the Edict of Nantes, signed by Henri the Fourth, had protected them: their temples, their schools, even their own fortified towns."},
+  {"id": "where", "text": "They live mostly in a crescent across the south and west: La Rochelle, Poitou, the Cévennes, Languedoc, the Dauphiné."},
+  {"id": "louis", "text": "But Louis the Fourteenth wants one king, one law, one faith. And year after year, he tightens the screws."},
+  {"id": "dragoons", "text": "In sixteen eighty-one, he finds his weapon: the dragonnades. Dragoons are billeted in Protestant homes. They eat everything, break everything, and stay until the family converts."},
+  {"id": "converts", "text": "Whole villages convert in days. Soon the king is told that hardly any Protestants are left. So why keep the Edict of Nantes?"},
+  {"id": "edict", "text": "The Edict of Fontainebleau revokes it. Temples are to be demolished. Pastors have fifteen days to leave the kingdom. Children must be baptized Catholic. And ordinary Protestants are forbidden to leave. The penalty for men: the galleys."},
+  {"id": "flight", "text": "They leave anyway. By night, in disguise, across mountain passes and on smugglers' boats. Around two hundred thousand escape."},
+  {"id": "havens", "text": "They go to the Dutch Republic, to England, to Switzerland, and to the German states. Eleven days after the revocation, the Elector of Brandenburg publishes the Edict of Potsdam, and invites them in."},
+  {"id": "cost", "text": "France loses weavers, watchmakers, merchants and officers. By seventeen hundred, roughly one in five people in Berlin is French."},
+  {"id": "galleys", "text": "Those who are caught are chained to the galleys: around fifteen hundred men. In the Cévennes, the Camisards take up arms in seventeen-oh-two."},
+  {"id": "tolerance", "text": "Protestants only get their civil rights back in seventeen eighty-seven. A hundred and two years later."},
+  {"id": "refugee", "text": "But the Huguenots left one more mark. When they reached England, people needed a new word for them, borrowed from the French réfugié. Refugee."}
+ ]
+}
