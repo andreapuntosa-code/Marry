@@ -1,0 +1,25 @@
+{
+ "voice": {"voice": "am_michael", "lang": "en-us", "speed": 1.0},
+ "display": {},
+ "phrases": [
+  ["July fourteenth, seventeen eighty-nine", "July 14, 1789"], ["July fourteenth", "July 14"], ["thirty thousand", "30,000"],
+  ["Two hundred and fifty", "250"], ["twenty-four", "24"], ["one hundred and fourteen", "114"], ["eighty-two", "82"],
+  ["thirty-two", "32"], ["fifteen", "15"], ["seven prisoners", "7 prisoners"], ["a hundred dead", "100 dead"],
+  ["Louis the Sixteenth's", "Louis XVI's"], ["half past one", "1:30"], ["half past three", "3:30"]
+ ],
+ "shots": [
+  {"id": "hook", "text": "Paris, July fourteenth, seventeen eighty-nine. Bread has never been so expensive, the king has just dismissed his most popular minister, and foreign regiments surround the city."},
+  {"id": "invalides", "text": "In the morning, the crowd storms the Invalides and carries off about thirty thousand muskets. But without gunpowder, a musket is just a stick."},
+  {"id": "powder", "text": "The powder is here. Two hundred and fifty barrels, moved just days earlier into the most feared fortress in Paris: the Bastille."},
+  {"id": "fortress", "text": "Eight towers, walls twenty-four meters high, a moat. Inside, one hundred and fourteen defenders: eighty-two veteran invalids and thirty-two Swiss grenadiers. And about fifteen cannons."},
+  {"id": "launay", "text": "The governor is Bernard-René de Launay. From ten o'clock, he negotiates with delegates from the city hall. He even invites them to lunch."},
+  {"id": "crowd", "text": "But outside, the crowd keeps growing: almost a thousand armed men. At half past one, two of them climb onto the roof of a shop and cut the chains of the first drawbridge."},
+  {"id": "fire", "text": "The bridge crashes down. The crowd floods the outer courtyard. From the walls, the defenders open fire."},
+  {"id": "trap", "text": "The courtyard becomes a trap. For hours, the attackers fall, one after another."},
+  {"id": "gardes", "text": "At half past three, reinforcements arrive: the French Guards, soldiers who have switched to the people's side, led by Pierre-Augustin Hulin. They bring cannons. And they aim them at the gate."},
+  {"id": "surrender", "text": "At five, de Launay threatens to blow up all the powder, and half the neighborhood with it. Then he gives in. The bridge comes down."},
+  {"id": "enter", "text": "The crowd pours into the fortress. Inside, they find only seven prisoners."},
+  {"id": "toll", "text": "The cost: about a hundred dead among the attackers. Among the defenders, just one during the siege. De Launay will be killed soon after, on the way to the city hall."},
+  {"id": "rien", "text": "And at Versailles? In Louis the Sixteenth's diary, for July fourteenth, there is a single word. Rien. Nothing. The French Revolution has just begun."}
+ ]
+}
