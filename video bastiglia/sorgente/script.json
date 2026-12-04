@@ -1,0 +1,23 @@
+{
+ "voice": {"voice": "im_nicola", "lang": "it", "speed": 1.05},
+ "display": {
+  "millesettecentottantanove": "1789", "trentamila": "30.000", "duecentocinquanta": "250", "ventiquattro": "24",
+  "centoquattordici": "114", "ottantadue": "82", "trentadue": "32", "quindicina": "quindicina",
+  "mille": "1.000", "sette": "7", "cento": "100", "sedicesimo": "XVI", "quattordici": "14"
+ },
+ "shots": [
+  {"id": "hook", "text": "Parigi, quattordici luglio millesettecentottantanove. Il pane non è mai costato così tanto, il re ha appena licenziato il ministro più amato, e reggimenti stranieri circondano la città."},
+  {"id": "invalides", "text": "Al mattino, la folla assalta gli Invalides e porta via circa trentamila fucili. Ma senza polvere da sparo, un fucile è solo un bastone."},
+  {"id": "powder", "text": "La polvere è qui. Duecentocinquanta barili, portati pochi giorni prima nella fortezza più temuta di Parigi: la Bastiglia."},
+  {"id": "fortress", "text": "Otto torri, mura alte ventiquattro metri, un fossato. Dentro, centoquattordici difensori: ottantadue soldati invalidi e trentadue granatieri svizzeri. E una quindicina di cannoni."},
+  {"id": "launay", "text": "Il governatore è Bernard-René de Launay. Dalle dieci tratta con i delegati del municipio. Li invita perfino a pranzo."},
+  {"id": "crowd", "text": "Ma fuori la folla cresce: quasi mille uomini armati. All'una e mezza, due di loro salgono sul tetto di una bottega e tagliano le catene del primo ponte levatoio."},
+  {"id": "fire", "text": "Il ponte crolla. La folla invade il cortile esterno. Dalle mura, i difensori aprono il fuoco."},
+  {"id": "trap", "text": "Il cortile diventa una trappola. Per ore, gli assalitori cadono uno dopo l'altro."},
+  {"id": "gardes", "text": "Alle tre e mezza arrivano rinforzi: le Guardie Francesi, soldati passati dalla parte del popolo, guidati da Pierre-Augustin Hulin. Portano cannoni. E li puntano contro il portone."},
+  {"id": "surrender", "text": "Alle cinque, de Launay minaccia di far saltare tutta la polvere, e mezzo quartiere con lei. Poi cede. Il ponte si abbassa."},
+  {"id": "enter", "text": "La folla entra nella fortezza. Dentro, trova soltanto sette prigionieri."},
+  {"id": "toll", "text": "Il prezzo: circa cento morti tra gli assalitori. Tra i difensori, uno solo durante l'assedio. De Launay verrà ucciso poco dopo, sulla strada per il municipio."},
+  {"id": "rien", "text": "E a Versailles? Nel diario di Luigi sedicesimo, alla data del quattordici luglio, c'è una sola parola: niente. È appena cominciata la Rivoluzione francese."}
+ ]
+}
